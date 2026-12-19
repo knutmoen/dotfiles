@@ -1,0 +1,39 @@
+# --------------------------------------------------
+# Global Git configuration (safe to commit)
+# --------------------------------------------------
+
+[core]
+  editor = nvim
+  excludesfile = ~/.gitignore_global
+
+[pull]
+  rebase = true
+
+[init]
+  defaultBranch = main
+
+[color]
+  ui = auto
+
+# --------------------------------------------------
+# Dotfiles repo
+# --------------------------------------------------
+
+[includeIf "gitdir:/Users/knselo/dotfiles/**"]
+  path = ~/.gitconfig-personal
+
+[includeIf "gitdir:/Users/knselo/dotfiles/**"]
+  path = ~/.gitconfig-local-personal
+
+# --------------------------------------------------
+# Personal repos
+# --------------------------------------------------
+
+[includeIf "gitdir:/Users/knselo/development/privat/**"]
+  path = ~/.gitconfig-personal
+
+[includeIf "gitdir:/Users/knselo/development/privat/**"]
+  path = ~/.gitconfig-local-personal
+
+[include]
+  path = ~/dotfiles/stow/git/.gitconfig-local

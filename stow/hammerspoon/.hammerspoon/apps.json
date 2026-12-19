@@ -1,0 +1,93 @@
+{
+  "G": {
+    "app": "Google Chrome",
+    "process": "Google Chrome",
+    "icon": "🌐",
+    "tags": ["browser", "web", "internet"],
+    "hotkey": ["cmd", "alt", "G"]
+  },
+  "B": {
+    "app": "Brave Browser",
+    "process": "Brave Browser",
+    "icon": "🌐",
+    "tags": ["browser", "web", "internet"],
+    "hotkey": ["cmd", "alt", "B"]
+  },
+  "V": {
+    "app": "Vivaldi",
+    "process": "Vivaldi",
+    "icon": "🌐",
+    "tags": ["browser", "web", "internet"],
+    "hotkey": ["cmd", "alt", "V"]
+  },
+  "O": {
+    "app": "Microsoft Outlook",
+    "process": "Microsoft Outlook",
+    "icon": "📧",
+    "tags": ["mail", "email", "outlook"],
+    "hotkey": ["cmd", "alt", "O"]
+  },
+  "C": {
+    "app": "Visual Studio Code",
+    "process": "Code",
+    "icon": "💻",
+    "tags": ["vscode", "code", "dev", "IDE"],
+    "hotkey": ["cmd", "alt", "C"]
+  },
+  "S": {
+    "app": "Spotify",
+    "process": "Spotify",
+    "icon": "🎵",
+    "tags": ["music", "audio", "spotify"],
+    "hotkey": ["cmd", "alt", "S"]
+  },
+  "D": {
+    "app": "DataGrip",
+    "process": "DataGrip",
+    "icon": "🗄️",
+    "tags": ["database", "sql", "db", "IDE"],
+    "hotkey": ["cmd", "alt", "D"]
+  },
+  "M": {
+    "app": "Microsoft Teams",
+    "process": "Microsoft Teams",
+    "icon": "💬",
+    "tags": ["chat", "teams", "meet"],
+    "hotkey": ["cmd", "alt", "M"]
+  },
+  "I": {
+    "app": "IntelliJ IDEA",
+    "process": "IntelliJ IDEA",
+    "icon": "🧠",
+    "tags": ["jetbrains", "intellij", "java", "IDE"],
+    "hotkey": ["cmd", "alt", "I"]
+  },
+  "N": {
+    "app": "Notes",
+    "process": "Notes",
+    "icon": "📝",
+    "tags": ["notes", "wiki", "docs"],
+    "hotkey": ["cmd", "alt", "N"]
+  },
+    "A": {
+    "app": "Android Studio",
+    "process": "Android Studio",
+    "icon": "📝",
+    "tags": ["mobile", "android", "IDE", "code"],
+    "hotkey": ["cmd", "alt", "A"]
+  },
+    "P": {
+    "app": "Postman",
+    "process": "Postman",
+    "icon": "📝",
+    "tags": ["api", "rest", "development"],
+    "hotkey": ["cmd", "alt", "P"]
+  },
+   "J": {
+    "app": "Jottacloud",
+    "process": "Jottacloud",
+    "icon": "📊",
+    "tags": ["data", "cloud", "storage"],
+    "hotkey": ["cmd", "alt", "J"] 
+  }
+}

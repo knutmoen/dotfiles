@@ -1,0 +1,51 @@
+# Herdr keybindings
+
+onboarding = false
+
+[keys]
+# Use the same ergonomic prefix as the retained tmux configuration.
+prefix = "ctrl+a"
+goto = ["prefix+g", "ctrl+alt+p"]
+
+# Tab management
+new_tab = "prefix+c"
+rename_tab = "prefix+shift+t"
+previous_tab = "prefix+p"
+next_tab = "prefix+n"
+switch_tab = "prefix+1..9"
+close_tab = "prefix+x"
+
+# Keep the common workspace and pane actions available under the same prefix.
+settings = "prefix+s"
+workspace_picker = "prefix+w"
+new_workspace = "prefix+shift+n"
+rename_workspace = "prefix+shift+w"
+close_workspace = "prefix+shift+d"
+focus_pane_left = "prefix+h"
+focus_pane_down = "prefix+j"
+focus_pane_up = "prefix+k"
+focus_pane_right = "prefix+l"
+cycle_pane_next = "prefix+tab"
+split_vertical = "prefix+v"
+split_horizontal = "prefix+minus"
+resize_mode = "prefix+r"
+zoom = "prefix+z"
+toggle_sidebar = "prefix+b"
+close_pane = "prefix+shift+x"
+detach = "prefix+q"
+reload_config = "prefix+shift+r"
+
+[[keys.command]]
+key = "prefix+e"
+type = "plugin_action"
+command = "chmarax.herdr-nvim.toggle"
+description = "nvim sidebar"
+
+[[keys.command]]
+key = "prefix+o"
+type = "plugin_action"
+command = "chmarax.herdr-nvim.pick-file"
+description = "open file from agent output"
+
+[ui.toast]
+delivery = "herdr"
